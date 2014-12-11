@@ -1,7 +1,5 @@
 # How to install Brief last version ?!
 
-In the readme file we can see the address : "http://brief.mozdev.org/"
+In the readme file we can see the address : "http://brief.mozdev.org/" but this allows to install only an old version like Brief 1.7.3 (current version is 2.0b1
 
-But this adress only allows to install the old version Brief 1.7.3
-
-There is no indication at the moment to explain how to use last version of Brief, and Mozilla only proposes an old one with no update...
+You can install the development up-to-date version of Brief using https://addons.mozilla.org/en-US/firefox/addon/github-extension-installer/. That add-on allows direct installation from Github by adding a button "install to firefox" in the Github page.
