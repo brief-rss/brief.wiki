@@ -1,0 +1,7 @@
+- bump addon version to the correct one
+- if a new series, branch it off
+- update locales from Babelzilla if there's anything new
+- enable the complete locales if a release for public
+- push to github
+- generate the XPI
+- upload to AMO
