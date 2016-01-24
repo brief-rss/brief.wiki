@@ -1,4 +1,5 @@
 - Update locales from Babelzilla (if needed)
+- Bump Firefox version range
 - Bump addon to the new correct version
 - If a new release series:
   - Create the release branch
@@ -8,3 +9,5 @@
 - Generate the XPI file
 - Upload to AMO
 - Update release notes on AMO
+- If a stable release, release the new development version too
+- Bump version to `+git`
