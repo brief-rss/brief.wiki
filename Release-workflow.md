@@ -1,7 +1,10 @@
-- bump addon version to the correct one
-- if a new series, branch it off
-- update locales from Babelzilla if there's anything new
-- enable the complete locales if a release for public
-- push to github
-- generate the XPI
-- upload to AMO
+- Update locales from Babelzilla (if needed)
+- Bump addon to the new correct version
+- If a new release series:
+  - Create the release branch
+  - Enable the complete locales
+- Tag the new version
+- Push everything to github
+- Generate the XPI file
+- Upload to AMO
+- Update release notes on AMO
