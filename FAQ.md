@@ -16,7 +16,7 @@ To work around this exact problem Brief has a feed option ("Don't mark changed i
 
 ### But it used to be ok until recently?..
 
-This functionality was broken since the release of Brief 2.0 and fixed again in Brief 2.2 (January 2016). Sorry that this bugfix caused unexpected problems :-(
+This functionality was competely broken (as in "the updated feed items are never detected at all") since the release of Brief 2.0 and fixed again in Brief 2.2 (January 2016). Sorry that this bugfix caused unexpected problems :-(
 
 ### Why are Youtube entries often (but not always) marked as unread and "(updated)"?
 
