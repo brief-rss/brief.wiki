@@ -1,4 +1,5 @@
 - Update locales from Babelzilla (if needed)
+  - To preserve comments, download the replaced variant
 - Bump Firefox version range
 - If a stable release, release the new development version now
 - Bump addon to the new correct version
