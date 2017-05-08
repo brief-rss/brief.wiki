@@ -6,6 +6,14 @@ Please install Brief from AMO:
 
 You may also be able to install the most recent Brief development version using https://addons.mozilla.org/en-US/firefox/addon/github-extension-installer/. That add-on allows direct installation from Github by adding a button "install to firefox" in the Github page. However, please note that in this way you try to install an unsigned version which may be disabled by Firefox.
 
+## After updating to v2.3, Firefox can't find `chrome://brief/content/brief.xul`
+
+`brief.xul` was replaced with `brief.xhtml` in 2.3. This error is expected if you try to open the old address.
+
+If you had Brief open before restart on update, and the tab is restored after (maybe a pinned tab), you will see this error. You can close this tab and open a new Brief tab using the Brief button or shortcut (Ctrl+Alt+D).
+
+If you have bookmarked Brief, please modify the bookmark or delete it and create a new one instead.
+
 ## Why are items from certain feeds *always* marked unread and "(updated)" after a refresh?
 
 Feeds usually carry a "last update time" for every item for the feed reader to be able to know that something changed. Brief always checks if the last update time has changed and marks the item updated if so. This is often what you want, for example, if the author adds significant updates to an old post.
