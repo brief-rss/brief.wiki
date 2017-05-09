@@ -2,6 +2,8 @@
 - [How to install the latest Brief version?](#how-to-install-the-latest-brief-version)
 - [After updating to v2.3, Firefox can't find `chrome://brief/content/brief.xul`](#after-updating-to-v23-firefox-cant-find-chromebriefcontentbriefxul)
 - [Why are items from certain feeds *always* marked unread and "(updated)" after a refresh?](#why-are-items-from-certain-feeds-always-marked-unread-and-updated-after-a-refresh)
+- [Brief does not use the feeds folder synced from Firefox Sync](#brief-does-not-use-the-feeds-folder-synced-from-firefox-sync)
+
 
 ## How to install the latest Brief version?
 
@@ -34,3 +36,9 @@ This functionality was competely broken (as in "the updated feed items are never
 ### Why are Youtube entries often (but not always) marked as unread and "(updated)"?
 
 Unlike the feeds mentioned above, Youtube does include a "last update times" in the feed. However, it updates it a bit too often -- looks like it's updated on every new comment, if not every like -- that it's almost useless. You may still want to use the same "Don't mark changed items back as unread" feed option if you're not interested in these minor events.
+
+## Brief does not use the feeds folder synced from Firefox Sync
+
+Brief currently does not synchronize the home folder between Firefox installations. Every Brief install creates and uses a separate home folder. This is [a known issue](https://github.com/ancestorak/brief/issues/156) that will be fixed sooner or later.
+
+The most trivial workaround is to move one of these folders into the other one and move the feeds into the inner one. If you want a better integration, you need to find the ID for your synchronized folder in the new Firefox install (recipes to do this using [Sqlite Manager](https://github.com/ancestorak/brief/issues/138#issuecomment-76508939) or [Add Bookmark Here 2](https://github.com/ancestorak/brief/issues/138#issuecomment-76418364)), go to `about:config`, find `extensions.brief.homeFolder` and set it to the number you found.
