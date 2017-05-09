@@ -1,9 +1,13 @@
 ## Questions&Answers
+- [What is the current Brief version?](#what-is-the-current-brief-version)
 - [How to install the latest Brief version?](#how-to-install-the-latest-brief-version)
 - [After updating to v2.3, Firefox can't find `chrome://brief/content/brief.xul`](#after-updating-to-v23-firefox-cant-find-chromebriefcontentbriefxul)
 - [Why are items from certain feeds *always* marked unread and "(updated)" after a refresh?](#why-are-items-from-certain-feeds-always-marked-unread-and-updated-after-a-refresh)
 - [Brief does not use the feeds folder synced from Firefox Sync](#brief-does-not-use-the-feeds-folder-synced-from-firefox-sync)
 
+## What is the current Brief version?
+
+The current version is **Brief 2.3.0**, which should work with Firefox 52 to Firefox 56.
 
 ## How to install the latest Brief version?
 
