@@ -1,3 +1,8 @@
+## Questions&Answers
+- [How to install the latest Brief version?](#how-to-install-the-latest-brief-version)
+- [After updating to v2.3, Firefox can't find `chrome://brief/content/brief.xul`](#after-updating-to-v23-firefox-cant-find-chromebriefcontentbriefxul)
+- [Why are items from certain feeds *always* marked unread and "(updated)" after a refresh?](#why-are-items-from-certain-feeds-always-marked-unread-and-updated-after-a-refresh)
+
 ## How to install the latest Brief version?
 
 Please install Brief from AMO:
