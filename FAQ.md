@@ -7,7 +7,9 @@
 
 ## What is the current Brief version?
 
-The current version is **Brief 2.3.0**, which should work with Firefox 52 to Firefox 56.
+The current version is **Brief 2.5.1**, which should work with Firefox 57+.
+
+The current version for Firefox 52 to Firefox 56 is Brief 2.4.0.
 
 ## How to install the latest Brief version?
 
