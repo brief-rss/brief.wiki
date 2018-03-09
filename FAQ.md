@@ -45,6 +45,4 @@ Unlike the feeds mentioned above, Youtube does include a "last update times" in 
 
 ## Brief does not use the feeds folder synced from Firefox Sync
 
-Brief currently does not synchronize the home folder between Firefox installations. Every Brief install creates and uses a separate home folder. This is [a known issue](https://github.com/ancestorak/brief/issues/156) that will be fixed sooner or later.
-
-The most trivial workaround is to move one of these folders into the other one and move the feeds into the inner one. If you want a better integration, you need to find the ID for your synchronized folder in the new Firefox install (recipes to do this using [Sqlite Manager](https://github.com/ancestorak/brief/issues/138#issuecomment-76508939) or [Add Bookmark Here 2](https://github.com/ancestorak/brief/issues/138#issuecomment-76418364)), go to `about:config`, find `extensions.brief.homeFolder` and set it to the number you found.
+Brief 2.5 series synchronizes the feed list between installations on initial installation, but does not automatically update it afterwards. Bug #345 is tracking the latter problem.
