@@ -7,7 +7,7 @@
 
 ## What is the current Brief version?
 
-The current version is **Brief 2.5.1**, which should work with Firefox 57+.
+The current version is **Brief 2.5.5**, which should work with Firefox 57+.
 
 The current version for Firefox 52 to Firefox 56 is Brief 2.4.0.
 
@@ -46,3 +46,9 @@ Unlike the feeds mentioned above, Youtube does include a "last update times" in 
 ## Brief does not use the feeds folder synced from Firefox Sync
 
 Brief 2.5 series synchronizes the feed list between installations on initial installation, but does not automatically update it afterwards. Bug #345 is tracking the latter problem.
+
+## Embedded videos do not work in Brief
+
+Brief 2.5 had to disable all active content in the entries due to security problems. It will be possible to enable again when the [corresponding Mozilla bug] is fixed.
+
+[corresponding Mozilla bug]: https://bugzilla.mozilla.org/show_bug.cgi?id=1411641
